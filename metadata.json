@@ -1,0 +1,6 @@
+{
+  "name": "Courtyard Grill",
+  "description": "Premium Pakistani BBQ website for Courtyard Grill in Lahore, Pakistan, featuring beef kebabs, undercut tikka, interactive menu, reviews, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
